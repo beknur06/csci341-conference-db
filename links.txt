@@ -1,2 +1,3 @@
-Video: <PASTE LINK>
+Video: https://drive.google.com/drive/folders/1QJjBTpc0eGZjD-kWqNxkdbdhaBgpSjv0?usp=sharing
 Application URL: https://dbassign.onrender.com/   (admin UI: https://dbassign.onrender.com/docs)
+Demo account credentials: none required (no authentication)
